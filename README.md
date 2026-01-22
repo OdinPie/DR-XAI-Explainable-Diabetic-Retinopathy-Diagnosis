@@ -22,9 +22,12 @@ The goal of this project is not only to predict DR stages, but also to provide *
 ## 📸 Example Outputs
 
 <p align="center">
+<h3>Gradcam Results</h3>
   <img src="results/gradcam_visualization.png" width="800"/>
   <img src="results/gradcam_detailed.png" width="800"/>
+<h3>LIME Results</h3>
   <img src="results/lime_explanation.png" width="800"/>
+<h3>SHAP Results</h3>
   <img src="results/shap_explanation.png" width="800"/>
 </p>
 
